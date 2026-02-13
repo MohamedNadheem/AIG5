@@ -108,8 +108,9 @@ public class Pursuer: MonoBehaviour
 ```
 ### Output:
 
-![Uploading Screenshot 2026-02-12 143456.png…]()
-![Uploading Screenshot 2026-02-12 143836.png…]()
+<img width="1919" height="924" alt="Screenshot 2026-02-12 143456" src="https://github.com/user-attachments/assets/1153e819-5df3-4068-b5b0-0b17edfce063" />
+<img width="1919" height="974" alt="Screenshot 2026-02-12 143836" src="https://github.com/user-attachments/assets/a301cb33-4ca5-4021-8534-b97fa142e701" />
+
 
 
 ### Result:
